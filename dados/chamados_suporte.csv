@@ -1,0 +1,151 @@
+ID;DataAbertura;Solicitante;Categoria;Prioridade;Status;Tecnico;TempoResolucaoHoras;SLA
+1;2025-12-27;Usuario 1;Sistema;Média;Em andamento;Mariana;17;Cumprido
+2;2025-06-19;Usuario 2;Software;Alta;Em andamento;Rodrigo;16;Cumprido
+3;2025-06-29;Usuario 3;Software;Alta;Aberto;Ana;20;Cumprido
+4;2025-06-10;Usuario 4;Acesso;Alta;Em andamento;Rodrigo;6;Cumprido
+5;2025-09-18;Usuario 5;E-mail;Alta;Aberto;Carlos;28;Violado
+6;2025-07-12;Usuario 6;Sistema;Alta;Em andamento;Rodrigo;5;Cumprido
+7;2025-01-23;Usuario 7;E-mail;Crítica;Resolvido;Carlos;70;Violado
+8;2025-11-26;Usuario 8;E-mail;Alta;Resolvido;João;45;Violado
+9;2025-07-17;Usuario 9;Software;Média;Resolvido;Rodrigo;21;Cumprido
+10;2025-11-19;Usuario 10;Hardware;Média;Resolvido;Carlos;45;Violado
+11;2025-02-19;Usuario 11;Acesso;Média;Resolvido;Rodrigo;39;Violado
+12;2025-04-03;Usuario 12;Acesso;Crítica;Aberto;João;11;Cumprido
+13;2025-11-28;Usuario 13;Rede;Baixa;Resolvido;Mariana;5;Cumprido
+14;2025-05-13;Usuario 14;Hardware;Média;Resolvido;Carlos;24;Cumprido
+15;2025-03-29;Usuario 15;Rede;Baixa;Aberto;João;5;Cumprido
+16;2025-03-18;Usuario 16;Hardware;Crítica;Resolvido;Rodrigo;17;Cumprido
+17;2025-01-01;Usuario 17;Software;Média;Em andamento;Ana;29;Violado
+18;2025-12-24;Usuario 18;Software;Alta;Em andamento;Ana;9;Cumprido
+19;2025-09-11;Usuario 19;Rede;Alta;Em andamento;Rodrigo;15;Cumprido
+20;2025-12-19;Usuario 20;Hardware;Baixa;Resolvido;Mariana;26;Violado
+21;2025-07-20;Usuario 21;Software;Alta;Em andamento;Ana;14;Cumprido
+22;2025-12-07;Usuario 22;Acesso;Média;Aberto;Rodrigo;24;Cumprido
+23;2025-04-03;Usuario 23;Hardware;Baixa;Aberto;Ana;28;Violado
+24;2025-05-11;Usuario 24;Rede;Baixa;Aberto;Carlos;16;Cumprido
+25;2025-04-01;Usuario 25;Hardware;Baixa;Aberto;Carlos;8;Cumprido
+26;2025-10-16;Usuario 26;Hardware;Alta;Em andamento;João;18;Cumprido
+27;2025-07-24;Usuario 27;Rede;Alta;Resolvido;Mariana;17;Cumprido
+28;2025-07-30;Usuario 28;Sistema;Média;Resolvido;Rodrigo;59;Violado
+29;2025-04-26;Usuario 29;Software;Baixa;Em andamento;Ana;30;Violado
+30;2025-01-31;Usuario 30;Hardware;Baixa;Em andamento;Rodrigo;20;Cumprido
+31;2025-08-26;Usuario 31;E-mail;Baixa;Resolvido;Carlos;42;Violado
+32;2025-07-17;Usuario 32;Rede;Média;Aberto;Mariana;12;Cumprido
+33;2025-06-07;Usuario 33;Acesso;Alta;Resolvido;Carlos;32;Violado
+34;2025-05-19;Usuario 34;Rede;Baixa;Aberto;Rodrigo;12;Cumprido
+35;2025-12-08;Usuario 35;Acesso;Média;Aberto;Ana;13;Cumprido
+36;2025-03-10;Usuario 36;Software;Alta;Resolvido;Ana;60;Violado
+37;2025-09-20;Usuario 37;E-mail;Crítica;Aberto;Mariana;16;Cumprido
+38;2025-05-27;Usuario 38;Software;Crítica;Em andamento;Ana;0;Cumprido
+39;2025-09-09;Usuario 39;Rede;Média;Resolvido;Ana;10;Cumprido
+40;2025-10-09;Usuario 40;Software;Crítica;Resolvido;Mariana;13;Cumprido
+41;2025-03-22;Usuario 41;Sistema;Crítica;Em andamento;Mariana;27;Violado
+42;2025-07-20;Usuario 42;Software;Baixa;Em andamento;Carlos;19;Cumprido
+43;2025-02-16;Usuario 43;E-mail;Crítica;Aberto;Mariana;13;Cumprido
+44;2025-04-08;Usuario 44;Rede;Média;Em andamento;Mariana;29;Violado
+45;2025-05-18;Usuario 45;Sistema;Baixa;Resolvido;Rodrigo;26;Violado
+46;2025-07-23;Usuario 46;Sistema;Crítica;Aberto;Rodrigo;14;Cumprido
+47;2025-11-15;Usuario 47;Hardware;Média;Em andamento;Rodrigo;22;Cumprido
+48;2025-01-22;Usuario 48;Rede;Crítica;Aberto;João;13;Cumprido
+49;2025-01-22;Usuario 49;Acesso;Alta;Aberto;Carlos;0;Cumprido
+50;2025-07-30;Usuario 50;Rede;Crítica;Em andamento;Ana;19;Cumprido
+51;2025-02-14;Usuario 51;Hardware;Média;Resolvido;João;29;Violado
+52;2025-04-08;Usuario 52;E-mail;Baixa;Em andamento;Carlos;20;Cumprido
+53;2025-07-05;Usuario 53;Rede;Baixa;Resolvido;Carlos;26;Violado
+54;2025-07-01;Usuario 54;E-mail;Crítica;Resolvido;Carlos;44;Violado
+55;2025-01-02;Usuario 55;Rede;Crítica;Em andamento;Ana;18;Cumprido
+56;2025-07-06;Usuario 56;Hardware;Crítica;Em andamento;Rodrigo;11;Cumprido
+57;2025-12-25;Usuario 57;E-mail;Baixa;Resolvido;Carlos;2;Cumprido
+58;2025-10-08;Usuario 58;Sistema;Alta;Em andamento;Ana;15;Cumprido
+59;2025-02-04;Usuario 59;Software;Crítica;Em andamento;Ana;23;Cumprido
+60;2025-11-21;Usuario 60;E-mail;Baixa;Aberto;João;24;Cumprido
+61;2025-12-27;Usuario 61;Hardware;Crítica;Em andamento;Ana;20;Cumprido
+62;2025-05-01;Usuario 62;E-mail;Crítica;Resolvido;Ana;3;Cumprido
+63;2025-01-10;Usuario 63;Rede;Alta;Resolvido;Ana;28;Violado
+64;2025-06-05;Usuario 64;Acesso;Crítica;Resolvido;Ana;69;Violado
+65;2025-07-22;Usuario 65;Software;Crítica;Aberto;Carlos;12;Cumprido
+66;2025-08-23;Usuario 66;Software;Baixa;Aberto;João;15;Cumprido
+67;2025-04-10;Usuario 67;Acesso;Baixa;Resolvido;Ana;71;Violado
+68;2025-01-30;Usuario 68;Hardware;Alta;Em andamento;Carlos;18;Cumprido
+69;2025-03-09;Usuario 69;Software;Alta;Aberto;Rodrigo;13;Cumprido
+70;2025-08-13;Usuario 70;Acesso;Baixa;Resolvido;Ana;10;Cumprido
+71;2025-11-12;Usuario 71;Hardware;Baixa;Aberto;João;29;Violado
+72;2025-08-08;Usuario 72;Rede;Crítica;Aberto;Mariana;15;Cumprido
+73;2025-05-03;Usuario 73;Acesso;Média;Em andamento;João;25;Violado
+74;2025-04-18;Usuario 74;Software;Alta;Aberto;Rodrigo;3;Cumprido
+75;2025-03-26;Usuario 75;Acesso;Baixa;Em andamento;Mariana;15;Cumprido
+76;2025-12-17;Usuario 76;Software;Alta;Em andamento;João;1;Cumprido
+77;2025-12-13;Usuario 77;Software;Baixa;Resolvido;Carlos;30;Violado
+78;2025-09-13;Usuario 78;Rede;Média;Em andamento;João;25;Violado
+79;2025-03-31;Usuario 79;Sistema;Baixa;Resolvido;João;32;Violado
+80;2025-06-30;Usuario 80;Rede;Média;Em andamento;Ana;14;Cumprido
+81;2025-05-17;Usuario 81;Rede;Alta;Aberto;Ana;28;Violado
+82;2025-03-11;Usuario 82;Acesso;Média;Resolvido;João;6;Cumprido
+83;2025-10-10;Usuario 83;Acesso;Alta;Em andamento;Ana;8;Cumprido
+84;2025-10-26;Usuario 84;Acesso;Baixa;Em andamento;João;4;Cumprido
+85;2025-07-28;Usuario 85;Hardware;Crítica;Aberto;Ana;26;Violado
+86;2025-08-06;Usuario 86;Sistema;Média;Resolvido;João;70;Violado
+87;2025-08-16;Usuario 87;E-mail;Crítica;Em andamento;Rodrigo;14;Cumprido
+88;2025-06-07;Usuario 88;Rede;Alta;Em andamento;João;10;Cumprido
+89;2025-11-10;Usuario 89;Hardware;Baixa;Em andamento;Rodrigo;8;Cumprido
+90;2025-10-01;Usuario 90;Sistema;Média;Resolvido;Rodrigo;25;Violado
+91;2025-10-02;Usuario 91;E-mail;Crítica;Em andamento;João;23;Cumprido
+92;2025-05-13;Usuario 92;Software;Crítica;Resolvido;Mariana;71;Violado
+93;2025-07-03;Usuario 93;Software;Baixa;Em andamento;Mariana;17;Cumprido
+94;2025-07-25;Usuario 94;Sistema;Alta;Aberto;João;1;Cumprido
+95;2025-12-14;Usuario 95;Rede;Média;Em andamento;Mariana;8;Cumprido
+96;2025-12-06;Usuario 96;Acesso;Média;Aberto;Carlos;17;Cumprido
+97;2025-07-13;Usuario 97;Sistema;Crítica;Resolvido;Rodrigo;1;Cumprido
+98;2025-04-11;Usuario 98;Software;Crítica;Em andamento;Ana;9;Cumprido
+99;2025-12-21;Usuario 99;Hardware;Crítica;Em andamento;João;4;Cumprido
+100;2025-11-16;Usuario 100;Hardware;Baixa;Em andamento;Mariana;2;Cumprido
+101;2025-11-30;Usuario 101;Acesso;Crítica;Resolvido;Rodrigo;68;Violado
+102;2025-06-29;Usuario 102;Hardware;Baixa;Aberto;Rodrigo;12;Cumprido
+103;2025-12-17;Usuario 103;Software;Média;Em andamento;João;7;Cumprido
+104;2025-11-19;Usuario 104;E-mail;Alta;Em andamento;Rodrigo;17;Cumprido
+105;2025-12-08;Usuario 105;Rede;Alta;Aberto;Mariana;19;Cumprido
+106;2025-02-21;Usuario 106;Hardware;Alta;Resolvido;Carlos;20;Cumprido
+107;2025-02-16;Usuario 107;Hardware;Baixa;Resolvido;Ana;60;Violado
+108;2025-03-07;Usuario 108;Hardware;Média;Resolvido;Ana;22;Cumprido
+109;2025-03-30;Usuario 109;Rede;Alta;Em andamento;Carlos;15;Cumprido
+110;2025-10-09;Usuario 110;E-mail;Média;Resolvido;João;45;Violado
+111;2025-09-25;Usuario 111;Acesso;Baixa;Aberto;Ana;16;Cumprido
+112;2025-10-19;Usuario 112;Acesso;Alta;Aberto;Mariana;12;Cumprido
+113;2025-11-28;Usuario 113;Acesso;Baixa;Resolvido;Ana;32;Violado
+114;2025-07-28;Usuario 114;E-mail;Crítica;Resolvido;Ana;69;Violado
+115;2025-04-16;Usuario 115;Rede;Baixa;Aberto;Ana;26;Violado
+116;2025-10-31;Usuario 116;Acesso;Alta;Resolvido;Mariana;34;Violado
+117;2025-03-07;Usuario 117;Software;Média;Aberto;Rodrigo;29;Violado
+118;2025-02-20;Usuario 118;Sistema;Baixa;Resolvido;Ana;46;Violado
+119;2025-08-31;Usuario 119;E-mail;Média;Aberto;Rodrigo;19;Cumprido
+120;2025-07-02;Usuario 120;Hardware;Baixa;Resolvido;Mariana;55;Violado
+121;2025-06-14;Usuario 121;E-mail;Alta;Em andamento;Rodrigo;27;Violado
+122;2025-11-10;Usuario 122;Software;Baixa;Resolvido;Mariana;39;Violado
+123;2025-07-15;Usuario 123;Hardware;Média;Em andamento;Rodrigo;25;Violado
+124;2025-04-07;Usuario 124;E-mail;Baixa;Aberto;Rodrigo;27;Violado
+125;2025-09-11;Usuario 125;Sistema;Alta;Em andamento;Mariana;14;Cumprido
+126;2025-02-19;Usuario 126;Rede;Crítica;Em andamento;Ana;22;Cumprido
+127;2025-06-13;Usuario 127;E-mail;Baixa;Resolvido;Ana;55;Violado
+128;2025-05-30;Usuario 128;Rede;Alta;Resolvido;João;11;Cumprido
+129;2025-05-25;Usuario 129;E-mail;Alta;Resolvido;João;3;Cumprido
+130;2025-10-26;Usuario 130;Software;Média;Aberto;Rodrigo;6;Cumprido
+131;2025-02-02;Usuario 131;Hardware;Baixa;Em andamento;João;18;Cumprido
+132;2025-12-11;Usuario 132;Acesso;Baixa;Em andamento;João;9;Cumprido
+133;2025-04-10;Usuario 133;E-mail;Baixa;Aberto;Rodrigo;20;Cumprido
+134;2025-11-24;Usuario 134;Hardware;Crítica;Em andamento;Carlos;6;Cumprido
+135;2025-08-09;Usuario 135;E-mail;Crítica;Em andamento;João;10;Cumprido
+136;2025-06-04;Usuario 136;Sistema;Baixa;Em andamento;Ana;7;Cumprido
+137;2025-05-15;Usuario 137;E-mail;Alta;Aberto;Carlos;27;Violado
+138;2025-01-31;Usuario 138;Acesso;Alta;Aberto;João;2;Cumprido
+139;2025-02-19;Usuario 139;E-mail;Baixa;Aberto;Rodrigo;3;Cumprido
+140;2025-09-20;Usuario 140;Hardware;Alta;Aberto;João;11;Cumprido
+141;2025-07-28;Usuario 141;Rede;Média;Resolvido;Ana;45;Violado
+142;2025-09-10;Usuario 142;Rede;Crítica;Em andamento;Mariana;13;Cumprido
+143;2025-12-15;Usuario 143;Acesso;Baixa;Resolvido;Rodrigo;11;Cumprido
+144;2025-02-25;Usuario 144;Sistema;Média;Em andamento;Carlos;12;Cumprido
+145;2025-06-25;Usuario 145;Acesso;Baixa;Aberto;Rodrigo;16;Cumprido
+146;2025-04-02;Usuario 146;Sistema;Crítica;Aberto;Carlos;3;Cumprido
+147;2025-06-28;Usuario 147;Acesso;Alta;Resolvido;Carlos;57;Violado
+148;2025-10-24;Usuario 148;Hardware;Média;Resolvido;Ana;57;Violado
+149;2025-10-30;Usuario 149;Acesso;Baixa;Aberto;João;28;Violado
+150;2025-01-20;Usuario 150;Rede;Crítica;Em andamento;João;28;Violado
